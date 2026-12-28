@@ -1,0 +1,26 @@
+name: InfiniteDamage
+version: 1.2.0
+main: de.brainse.infinitedamage.InfiniteDamagePlugin
+api-version: '1.21'
+author: Brainse
+description: Ein serverseitiges Plugin mit einem Schwert, das maximalen Schaden verursacht.
+prefix: InfiniteDamage
+commands:
+  infinitedamage:
+    description: Gibt ein Schwert mit maximalem Schaden oder lädt die Konfiguration neu.
+    usage: /infinitedamage [give|reload|info|selftest] [Spieler]
+    aliases: [isword, unendschwert]
+    permission: infinitedamage.use
+permissions:
+  infinitedamage.use:
+    description: Darf das Plugin und /infinitedamage info verwenden.
+    default: true
+  infinitedamage.give:
+    description: Darf das Unendliche Schwert mit /infinitedamage give erhalten.
+    default: op
+  infinitedamage.reload:
+    description: Darf die Plugin-Konfiguration neu laden.
+    default: op
+  infinitedamage.selftest:
+    description: Darf /infinitedamage selftest ausführen (prüft die Installation mit Testtieren).
+    default: op
