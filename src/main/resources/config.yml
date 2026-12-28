@@ -1,0 +1,29 @@
+# Schaden des Unendlichen Schwerts.
+# Maximalwert ist Float.MAX_VALUE: Minecraft rechnet Schaden als float.
+# Größere Werte (z. B. 1.0E300) laufen zu Infinity und werden von der
+# Schadensberechnung komplett ignoriert — das Schwert macht dann GARKEINEN Schaden.
+# Das Plugin begrenzt Werte deshalb automatisch auf Float.MAX_VALUE.
+damage: 3.4028234663852886E38
+
+# true: Das Schwert darf auch Spieler verletzen.
+# false: Das Schwert wirkt nur gegen Mobs und andere Nicht-Spieler.
+pvp: true
+
+# true: Spieler im Creative-Modus werden nicht getroffen.
+# false: Auch Creative-Spieler werden durch einen Treffer getötet.
+ignore-creative: true
+
+# true: Das Schwert wirkt auch, wenn eine Kreatur (z. B. ein Zombie) es hält.
+# false: Nur Spieler lösen den unendlichen Schaden aus.
+mob-damagers: true
+
+# true: Jeden Treffer mit Details ins Server-Log schreiben (Fehlersuche).
+debug: false
+
+# Anzeigename des Schwerts.
+display-name: "§6Unendliches Schwert"
+
+# Beschreibung unter dem Namen.
+lore:
+  - "§7Unendlicher Schaden"
+  - "§8Ein Treffer genügt"
