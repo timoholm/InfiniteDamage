@@ -1,7 +1,8 @@
 # InfiniteDamage — Unendliches Schwert für Paper
 
-**InfiniteDamage** ist ein serverseitiges Plugin für Paper-Server. Es fügt ein **Unendliches Schwert** hinzu: Ein Treffer verursacht maximalen Schaden und tötet normale Ziele in einem Schlag.
+**Deutsch** | [English](README.en.md)
 
+**InfiniteDamage** ist ein serverseitiges Plugin für Paper-Server. Es fügt ein **Unendliches Schwert** hinzu: Ein Treffer verursacht maximalen Schaden und tötet normale Ziele in einem Schlag.
 > Wichtig: Für einen Paper-Server ist das technisch ein **Plugin**, kein clientseitiger Mod. Es funktioniert daher auch mit Browser-Clients wie Eaglercraft, weil die Änderung auf dem Server passiert.
 
 ## Features
@@ -16,7 +17,7 @@
 
 ## Installation
 
-1. `dist/InfiniteDamage.jar` herunterladen.
+1. `InfiniteDamage.jar` aus dem [aktuellen Release](../../releases/latest) herunterladen.
 2. Den Server stoppen.
 3. Die JAR-Datei in den Ordner `plugins/` des Servers legen.
 4. Den Server starten.
@@ -157,11 +158,10 @@ dist/InfiniteDamage.jar
 ```text
 InfiniteDamage/
 ├── README.md
+├── README.en.md
 ├── LICENSE
 ├── build.sh
 ├── build.ps1
-├── dist/
-│   └── InfiniteDamage.jar
 └── src/main/
     ├── java/dev/timoholm/infinitedamage/
     │   └── InfiniteDamagePlugin.java
@@ -169,6 +169,8 @@ InfiniteDamage/
         ├── plugin.yml
         └── config.yml
 ```
+
+Die gebaute `dist/InfiniteDamage.jar` liegt nicht im Repository — sie wird als Release-Asset veröffentlicht.
 
 ## GitHub veröffentlichen
 
