@@ -129,14 +129,16 @@ Die Paper-API verweist auf weitere Bibliotheken (`adventure-key`, Guava, JetBrai
 Linux/macOS:
 
 ```bash
-./build.sh /opt/minecraft/server/libraries
+./build.sh /pfad/zum/server/libraries
 ```
 
 Windows PowerShell:
 
 ```powershell
-.\build.ps1 -Jars C:\pfad\zu\libraries
+.\build.ps1 -Jars C:\pfad\zum\libraries
 ```
+
+`libraries` ist der gleichnamige Ordner neben `paper.jar` im Serververzeichnis.
 
 Einzelne JARs funktionieren alternativ auch:
 
@@ -150,15 +152,6 @@ Die fertige Datei liegt danach unter:
 dist/InfiniteDamage.jar
 ```
 
-### Build direkt auf dem Server
-
-`build-vm.sh` ist ein Convenience-Skript für diesen Server: Es nutzt automatisch
-`/opt/minecraft/server/libraries` als Klassenpfad.
-
-```bash
-bash build-vm.sh
-```
-
 ## Projektstruktur
 
 ```text
@@ -167,11 +160,10 @@ InfiniteDamage/
 ├── LICENSE
 ├── build.sh
 ├── build.ps1
-├── build-vm.sh
 ├── dist/
 │   └── InfiniteDamage.jar
 └── src/main/
-    ├── java/de/brainse/infinitedamage/
+    ├── java/dev/timoholm/infinitedamage/
     │   └── InfiniteDamagePlugin.java
     └── resources/
         ├── plugin.yml
