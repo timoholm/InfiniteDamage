@@ -7,7 +7,7 @@ DIST_DIR="$ROOT_DIR/dist"
 
 if [[ $# -eq 0 ]]; then
   echo "Benutzung: ./build.sh <paper-api.jar|Ordner mit JARs> [weitere JARs oder Ordner ...]"
-  echo "Beispiel:  ./build.sh /opt/minecraft/server/libraries"
+  echo "Beispiel:  ./build.sh /pfad/zum/server/libraries"
   exit 1
 fi
 
